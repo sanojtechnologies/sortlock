@@ -1,6 +1,6 @@
 # Privacy Policy for Sortlock
 
-**Last Updated**: November 29, 2026
+**Last Updated**: November 30, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -21,7 +21,7 @@ None of this is uploaded or sent to us. Uninstalling the app removes everything 
 
 ## Advertising (Google AdMob)
 
-The game shows ads served by Google AdMob, a Google service: an occasional ad between levels, and optional rewarded ads you can choose to watch for a free hint or extra vial. To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects and shares the following automatically:
+The game shows ads served by Google AdMob, a Google service: an occasional ad between levels, and optional rewarded ads you can choose to watch for a free hint or extra vial, or to double the coins from a win. To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects and shares the following automatically:
 
 - **Device identifiers**: the Android advertising ID and app set ID
 - **IP address**, which can be used to estimate your general location
@@ -46,7 +46,7 @@ When the game crashes or hits an error, it sends a crash report to Firebase Cras
 - **Device information**: for example the phone model, Android version, app version, free memory and orientation
 - **A Crashlytics installation ID**: a random number that lets us count how many devices a crash affects. It is not your advertising ID and does not identify you
 
-Reports never include your game progress, coins, name, contacts or location. Crash reports follow the same consent as ads: where the consent form is shown, they are sent only if ads may be requested, and they stop if you change your choice in **Ad privacy options**. Firebase keeps crash reports for 90 days. This data is encrypted in transit and processed under Google's privacy policy: https://policies.google.com/privacy and Firebase's privacy information: https://firebase.google.com/support/privacy
+Reports never include your game progress, coins, name, contacts or location. In the European Economic Area, the UK and Switzerland, where the game shows Google's consent form, no crash reports are sent at all. Elsewhere they are sent automatically; there is no setting to turn them off. Firebase keeps crash reports for 90 days. This data is encrypted in transit and processed under Google's privacy policy: https://policies.google.com/privacy and Firebase's privacy information: https://firebase.google.com/support/privacy
 
 ## Daily reminder (optional)
 
@@ -71,7 +71,7 @@ The game is not directed at children under 13, and we do not knowingly collect p
 
 ## Your rights
 
-We do not hold personal data about you on any server of our own. Crash reports are not linked to you; if you want reports from your device deleted, contact us with the date of the crash and your phone model. Your on-device data is under your control, as described above. For data processed by Google for advertising, see Google's privacy policy and controls.
+We do not hold personal data about you on any server of our own. Crash reports are not linked to you, so we cannot pick out the reports from one device; Firebase deletes every crash report automatically after 90 days.
 
 For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising and crash report data is processed by Google as described above.
 
