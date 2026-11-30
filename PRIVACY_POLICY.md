@@ -5,7 +5,7 @@
 
 ## Summary
 
-Sortlock is a ball sort puzzle game. Your progress is saved on your phone only. We have no accounts and no servers of our own. The game is free and shows ads from Google AdMob, and sends crash reports to Google's Firebase Crashlytics so we can fix problems. Both collect some device data, as described below.
+Sortlock is a ball sort puzzle game. Your progress is saved on your phone only. We have no accounts and no servers of our own. The game is free to play and shows ads from Google AdMob; an optional one-time purchase through Google Play removes the ads between levels. It also sends crash reports to Google's Firebase Crashlytics so we can fix problems. Both collect some device data, as described below.
 
 ## Your game data stays on your device
 
@@ -16,12 +16,13 @@ Sortlock saves the following on your phone, so you can continue where you left o
 - **Streak and coins**: your current and best streak, and your coin balance
 - **Preferences**: sound on or off, your chosen ball style, and which tips you have already seen
 - **Other ways to play**: your Practice, Sort Sprint, puzzle pack and challenge results, themes bought with coins, and the board you are in the middle of
+- **Remove ads**: whether you have bought it, as last confirmed by Google Play
 
 None of this is uploaded or sent to us. Uninstalling the app removes everything it stored; if you use your phone's own backup (for example Android backup to your Google account), your phone may restore this game progress on a new or reset device. That backup is handled by your phone and Google, not by us. Coins have no real-world value and cannot be bought.
 
 ## Advertising (Google AdMob)
 
-The game shows ads served by Google AdMob, a Google service: an occasional ad between levels, and optional rewarded ads you can choose to watch for a free hint or extra vial, or to double the coins from a win. To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects and shares the following automatically:
+The game shows ads served by Google AdMob, a Google service: an occasional ad between levels (unless you buy Remove ads), and optional rewarded ads you can choose to watch for a free hint or extra vial, or to double the coins from a win. To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects and shares the following automatically:
 
 - **Device identifiers**: the Android advertising ID and app set ID
 - **IP address**, which can be used to estimate your general location
@@ -37,6 +38,14 @@ Ads need an internet connection. Playing the game never does.
 **Consent**: in the European Economic Area, the UK and Switzerland, the game shows Google's consent form before ads are personalised. You can change your choice at any time with **Ad privacy options** at the bottom of the main menu.
 
 **Your choices**: you can reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your phone).
+
+## In-app purchase (Google Play)
+
+You can buy one optional item, **Remove ads**, a one-time purchase that stops the ad between levels for good. The optional rewarded ads stay available if you choose to watch them.
+
+- The purchase is made and paid for through Google Play, under Google's terms. We never see your card or other payment details.
+- To restore the purchase after a reinstall or on a new phone, and to remove it after a refund, the game asks Google Play each time it starts whether your Google account owns it. The answer is kept on your phone only and is not sent to us.
+- Refunds are handled by Google Play.
 
 ## Crash reports (Google Firebase Crashlytics)
 
@@ -61,6 +70,7 @@ When you tap **Share** after a daily puzzle or a challenge, the game opens your 
 - **Internet and network state**: for ads and crash reports only
 - **Advertising ID and ad services**: used by Google's ads SDK, as described above
 - **Notifications**: only if you turn on the daily reminder
+- **Google Play billing**: lets Google Play handle the optional Remove ads purchase
 - **Run at startup**: to restore your scheduled daily reminders after the phone restarts
 - **Vibration**: for short haptic taps during play (switching sound off also turns these off)
 - **Keep awake / background work**: used by the ads SDK and the notification system for short background tasks
