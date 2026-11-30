@@ -1,11 +1,11 @@
 # Privacy Policy for Sortlock
 
-**Last Updated**: November 30, 2026
+**Last Updated**: December 1, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
 
-Sortlock is a ball sort puzzle game. Your progress is saved on your phone only. We have no accounts and no servers of our own. The game is free to play and shows ads from Google AdMob; an optional one-time purchase through Google Play removes the ads between levels. It also sends crash reports to Google's Firebase Crashlytics so we can fix problems. Both collect some device data, as described below.
+Sortlock is a ball sort puzzle game. Your progress is saved on your phone only. We have no accounts and no servers of our own. The game is free to play and shows ads from Google AdMob; an optional one-time purchase through Google Play removes the ads between levels. It also sends crash reports to Google's Firebase Crashlytics so we can fix problems, and basic game statistics to Google Analytics for Firebase so we can see which levels are too hard and whether players come back. These collect some device data, as described below.
 
 ## Your game data stays on your device
 
@@ -57,6 +57,15 @@ When the game crashes or hits an error, it sends a crash report to Firebase Cras
 
 Reports never include your game progress, coins, name, contacts or location. In the European Economic Area, the UK and Switzerland, where the game shows Google's consent form, no crash reports are sent at all. Elsewhere they are sent automatically; there is no setting to turn them off. Firebase keeps crash reports for 90 days. This data is encrypted in transit and processed under Google's privacy policy: https://policies.google.com/privacy and Firebase's privacy information: https://firebase.google.com/support/privacy
 
+## Game statistics (Google Analytics for Firebase)
+
+To learn which levels are too hard, which features are used and whether players come back, the game sends a few gameplay events to Google Analytics for Firebase, a Google service:
+
+- **Gameplay events**: a board started or left (the mode, the level number, whether it was solved, the number of moves, hints and extra vials, and the stars), a Sort Sprint score, a hint or extra vial taken (and whether it was paid with coins or an ad), and an ad shown
+- **What Firebase adds itself**: an app instance ID (a random number for this installation, reset if you reinstall), the phone model, Android version, app version, language, the country or region estimated from your IP address, when the app is first opened and how long sessions last, events from the Google AdMob ads SDK about ads shown, and a record when the Remove ads purchase is made (its product and price)
+
+The game never sends your advertising ID or Android ID to Analytics, and ad personalisation signals are off. No name, contacts, precise location or game save data are sent. Game statistics follow the same rule as crash reports: in the European Economic Area, the UK and Switzerland, where the game shows Google's consent form, none are sent, and anything already collected on the phone is deleted. Google Analytics keeps this data for 2 months. It is encrypted in transit and processed under Google's privacy policy: https://policies.google.com/privacy and Firebase's privacy information: https://firebase.google.com/support/privacy
+
 ## Daily reminder (optional)
 
 If you turn on the daily reminder, the game asks for permission to show notifications and schedules a reminder on your phone at 7 pm. Reminders are created on the device; no notification data is sent to us or anyone else. You can turn notifications off in your phone's settings at any time.
@@ -69,7 +78,7 @@ If you install the game from a friend's challenge link, the game asks Google Pla
 
 ## Permissions
 
-- **Internet and network state**: for ads and crash reports only
+- **Internet and network state**: for ads, crash reports and game statistics only
 - **Advertising ID and ad services**: used by Google's ads SDK, as described above
 - **Notifications**: only if you turn on the daily reminder
 - **Google Play billing**: lets Google Play handle the optional Remove ads purchase
@@ -84,9 +93,9 @@ The game is not directed at children under 13, and we do not knowingly collect p
 
 ## Your rights
 
-We do not hold personal data about you on any server of our own. Crash reports are not linked to you, so we cannot pick out the reports from one device; Firebase deletes every crash report automatically after 90 days.
+We do not hold personal data about you on any server of our own. Crash reports are not linked to you, so we cannot pick out the reports from one device; Firebase deletes every crash report automatically after 90 days. Game statistics are tied only to a random app instance ID, not to you; uninstalling the game starts a new one, and Google Analytics deletes the data after 2 months.
 
-For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising and crash report data is processed by Google as described above.
+For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising, crash report and game statistics data is processed by Google as described above.
 
 ## Changes
 
