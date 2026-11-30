@@ -65,12 +65,15 @@ If you turn on the daily reminder, the game asks for permission to show notifica
 
 When you tap **Share** after a daily puzzle or a challenge, the game opens your phone's share menu with a short text: your result, as colored squares and stars, and a link to the game. Nothing is shared unless you choose an app and send it.
 
+If you install the game from a friend's challenge link, the game asks Google Play once, on your phone, for the challenge code in that link, so it can open the same board. That information stays on your phone and is not sent to us or anyone else.
+
 ## Permissions
 
 - **Internet and network state**: for ads and crash reports only
 - **Advertising ID and ad services**: used by Google's ads SDK, as described above
 - **Notifications**: only if you turn on the daily reminder
 - **Google Play billing**: lets Google Play handle the optional Remove ads purchase
+- **Install referrer (Google Play)**: to open a friend's challenge when you install from their link, as described under Sharing
 - **Run at startup**: to restore your scheduled daily reminders after the phone restarts
 - **Vibration**: for short haptic taps during play (switching sound off also turns these off)
 - **Keep awake / background work**: used by the ads SDK and the notification system for short background tasks
